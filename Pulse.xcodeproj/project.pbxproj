@@ -6,6 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		648D25542F3B7A4D00540963 /* SensorManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 648D25532F3B7A4D00540963 /* SensorManager.swift */; };
+		648D25562F3B7B6600540963 /* RhythmEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 648D25552F3B7B6600540963 /* RhythmEngine.swift */; };
+		648D255A2F3B7C6D00540963 /* PersistenceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 648D25592F3B7C6D00540963 /* PersistenceController.swift */; };
+		648D25692F3B7DE800540963 /* VoiceRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 648D25682F3B7DE800540963 /* VoiceRecorder.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		648D25372F3B74D400540963 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,11 +34,37 @@
 		648D25212F3B74D200540963 /* Pulse.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Pulse.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		648D25362F3B74D400540963 /* PulseTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PulseTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		648D25402F3B74D400540963 /* PulseUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PulseUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		648D25532F3B7A4D00540963 /* SensorManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SensorManager.swift; sourceTree = "<group>"; };
+		648D25552F3B7B6600540963 /* RhythmEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RhythmEngine.swift; sourceTree = "<group>"; };
+		648D25592F3B7C6D00540963 /* PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceController.swift; sourceTree = "<group>"; };
+		648D25682F3B7DE800540963 /* VoiceRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceRecorder.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		648D25612F3B7CE700540963 /* Exceptions for "UI" folder in "Pulse" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				RhythmWaveView.swift,
+				SpikeButton.swift,
+				TimelineView.swift,
+			);
+			target = 648D25202F3B74D200540963 /* Pulse */;
+		};
+		648D256B2F3B7F8C00540963 /* Exceptions for "Pulse" folder in "Pulse" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 648D25202F3B74D200540963 /* Pulse */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		648D25232F3B74D200540963 /* Pulse */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				648D256B2F3B7F8C00540963 /* Exceptions for "Pulse" folder in "Pulse" target */,
+			);
 			path = Pulse;
 			sourceTree = "<group>";
 		};
@@ -43,6 +76,14 @@
 		648D25432F3B74D400540963 /* PulseUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = PulseUITests;
+			sourceTree = "<group>";
+		};
+		648D255D2F3B7CC100540963 /* UI */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				648D25612F3B7CE700540963 /* Exceptions for "UI" folder in "Pulse" target */,
+			);
+			path = UI;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -75,6 +116,9 @@
 		648D25182F3B74D200540963 = {
 			isa = PBXGroup;
 			children = (
+				648D25572F3B7BBB00540963 /* Engine */,
+				648D25582F3B7C3700540963 /* Store */,
+				648D255D2F3B7CC100540963 /* UI */,
 				648D25232F3B74D200540963 /* Pulse */,
 				648D25392F3B74D400540963 /* PulseTests */,
 				648D25432F3B74D400540963 /* PulseUITests */,
@@ -90,6 +134,24 @@
 				648D25402F3B74D400540963 /* PulseUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		648D25572F3B7BBB00540963 /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				648D25532F3B7A4D00540963 /* SensorManager.swift */,
+				648D25552F3B7B6600540963 /* RhythmEngine.swift */,
+				648D25682F3B7DE800540963 /* VoiceRecorder.swift */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		648D25582F3B7C3700540963 /* Store */ = {
+			isa = PBXGroup;
+			children = (
+				648D25592F3B7C6D00540963 /* PersistenceController.swift */,
+			);
+			path = Store;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -132,6 +194,7 @@
 			);
 			fileSystemSynchronizedGroups = (
 				648D25392F3B74D400540963 /* PulseTests */,
+				648D255D2F3B7CC100540963 /* UI */,
 			);
 			name = PulseTests;
 			packageProductDependencies = (
@@ -236,6 +299,10 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				648D255A2F3B7C6D00540963 /* PersistenceController.swift in Sources */,
+				648D25542F3B7A4D00540963 /* SensorManager.swift in Sources */,
+				648D25562F3B7B6600540963 /* RhythmEngine.swift in Sources */,
+				648D25692F3B7DE800540963 /* VoiceRecorder.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -399,11 +466,15 @@
 				DEVELOPMENT_TEAM = QG9N5AADMY;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Pulse/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "用于在 Pulse 中本地录制语音标记，不会上传到服务器。";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -428,11 +499,15 @@
 				DEVELOPMENT_TEAM = QG9N5AADMY;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Pulse/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "用于在 Pulse 中本地录制语音标记，不会上传到服务器。";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
